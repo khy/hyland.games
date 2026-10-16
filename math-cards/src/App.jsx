@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { generateQuestion } from './questions'
 
 const ADVANCE_DELAY = 700
-const QUESTION_TIME = 5000 // ms allowed per question
+const QUESTION_TIME = 10000 // ms allowed per question
 const TICK = 100 // ms per timer step
 const MIN_POINTS = 10
 const MAX_POINTS = 100
